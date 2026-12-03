@@ -25,14 +25,14 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['apikey'] = 'Clave de la API de AI Tutor';
-$string['apikey_help'] = 'Tu clave de la API de AI Tutor (empieza por sk-tutor-). Regístrate en https://ai-tutor.ai y crea una clave en https://ai-tutor.ai/dashboard/api. Las cuentas nuevas reciben 20 $ en créditos gratuitos. El generador de cursos de Lumination AI y los demás complementos de Lumination también usan esta clave.';
+$string['apikey_help'] = 'Tu clave de la API de AI Tutor (empieza por sk-tutor-). Regístrate en https://ai-tutor.ai y crea una clave en https://ai-tutor.ai/dashboard/api. Las claves nuevas incluyen créditos de prueba, y se pueden comprar más en paquetes en la página del plugin en Moodle Marketplace. El generador de cursos de Lumination AI y los demás complementos de Lumination también usan esta clave.';
 $string['backtoproviders'] = 'Volver a los proveedores de IA';
 $string['baseurl'] = 'URL base de la API';
 $string['baseurl_help'] = 'La URL base de la API de AI Tutor, incluido /api/v1. Deja el valor por defecto salvo que Lumination AI te indique otra.';
 $string['defaultinstancename'] = 'Lumination AI';
 $string['error_emptyreply'] = 'La API de AI Tutor devolvió una respuesta vacía.';
 $string['errorapiconnect'] = 'No se pudo conectar con la API de AI Tutor en {$a->host} ({$a->detail}). Revisa la URL base de la API en los ajustes del plugin y que este servidor tenga acceso a internet. ID de solicitud: {$a->requestid}';
-$string['errorapicredits'] = 'Tu clave de la API de AI Tutor se ha quedado sin créditos (HTTP 402). Compra créditos en https://ai-tutor.ai/dashboard/api y vuelve a intentarlo. ID de solicitud: {$a->requestid}';
+$string['errorapicredits'] = 'Tu clave de la API de AI Tutor se ha quedado sin créditos (HTTP 402). Compra más créditos en la página del plugin en Moodle Marketplace, https://marketplace.moodle.com/plugins/aiprovider_lumination, y vuelve a intentarlo. ID de solicitud: {$a->requestid}';
 $string['errorapihttp'] = 'La API de AI Tutor en {$a->host} devolvió HTTP {$a->code}: {$a->detail}. ID de solicitud: {$a->requestid}';
 $string['errorapijob'] = 'La API de AI Tutor no pudo completar la solicitud: {$a->detail}. ID de solicitud: {$a->requestid}';
 $string['errorapikey'] = 'La API de AI Tutor en {$a->host} rechazó la clave de API (HTTP {$a->code}: {$a->detail}). Abre «Probar conexión» desde los ajustes del proveedor Lumination AI para ver qué clave está usando Moodle y compárala con la clave de https://ai-tutor.ai/dashboard/api. Comprueba también que la URL base de la API sea https://ai-tutor.ai/api/v1. ID de solicitud: {$a->requestid}';

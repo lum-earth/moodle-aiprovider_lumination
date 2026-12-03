@@ -25,14 +25,14 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['apikey'] = 'AI Tutor API key';
-$string['apikey_help'] = 'Your AI Tutor API key (it starts with sk-tutor-). Register at https://ai-tutor.ai and create a key at https://ai-tutor.ai/dashboard/api. New accounts get $20 of free credits. The Lumination AI Course Generator and other Lumination add-ons use this key too.';
+$string['apikey_help'] = 'Your AI Tutor API key (it starts with sk-tutor-). Register at https://ai-tutor.ai and create a key at https://ai-tutor.ai/dashboard/api. New keys include trial credits, and more credits are sold as packs on this plugin's Moodle Marketplace page. The Lumination AI Course Generator and other Lumination add-ons use this key too.';
 $string['backtoproviders'] = 'Back to AI providers';
 $string['baseurl'] = 'API base URL';
 $string['baseurl_help'] = 'The AI Tutor API base URL, including /api/v1. Leave the default unless Lumination AI gives you another one.';
 $string['defaultinstancename'] = 'Lumination AI';
 $string['error_emptyreply'] = 'The AI Tutor API returned an empty answer.';
 $string['errorapiconnect'] = 'Could not connect to the AI Tutor API at {$a->host} ({$a->detail}). Check the API base URL in the plugin settings and that this server can reach the internet. Request ID: {$a->requestid}';
-$string['errorapicredits'] = 'Your AI Tutor API key has run out of credits (HTTP 402). Buy credits at https://ai-tutor.ai/dashboard/api and try again. Request ID: {$a->requestid}';
+$string['errorapicredits'] = 'Your AI Tutor API key has run out of credits (HTTP 402). Buy more credits on the plugin's Moodle Marketplace page, https://marketplace.moodle.com/plugins/aiprovider_lumination, and try again. Request ID: {$a->requestid}';
 $string['errorapihttp'] = 'The AI Tutor API at {$a->host} returned HTTP {$a->code}: {$a->detail}. Request ID: {$a->requestid}';
 $string['errorapijob'] = 'The AI Tutor API could not complete the request: {$a->detail}. Request ID: {$a->requestid}';
 $string['errorapikey'] = 'The AI Tutor API at {$a->host} rejected the API key (HTTP {$a->code}: {$a->detail}). Open Test connection from the Lumination AI provider settings to see which key Moodle is using and compare it with the key in https://ai-tutor.ai/dashboard/api. Also check that the API base URL is https://ai-tutor.ai/api/v1. Request ID: {$a->requestid}';

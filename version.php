@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'aiprovider_lumination';
-$plugin->version   = 2026102200;
+$plugin->version   = 2026120300;
 $plugin->requires  = 2025041400; // Moodle 5.0+.
 $plugin->supported = [500, 503];
 $plugin->maturity  = MATURITY_ALPHA;
-$plugin->release   = '0.1.0';
+$plugin->release   = '0.1.1';
